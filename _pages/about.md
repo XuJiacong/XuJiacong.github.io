@@ -107,7 +107,9 @@ Selected Publications
 
 <div class="pub-entry">
   <div class="pub-thumbnail">
-    <img src="images/instanthdr.png" alt="InstantHDR">
+    <video id="instanthdr-demo" autoplay muted loop playsinline preload="metadata" aria-label="Chair scene comparison: GaussHDR (left) and InstantHDR (Ours) (right)">
+      <source src="videos/instanthdr-chair-comparison.mp4" type="video/mp4">
+    </video>
   </div>
   <div class="pub-info">
     <b>InstantHDR: Single-forward Gaussian Splatting for High Dynamic Range 3D Reconstruction</b><br>
@@ -115,7 +117,7 @@ Selected Publications
     <i>ECCV 2026</i>
     <div class="buttons">
       <a href="https://arxiv.org/pdf/2603.11298" target="_blank">PDF</a>
-      <a href="/" target="_blank">Project Page</a>
+      <a href="https://bugjudger.github.io/InstantHDR/" target="_blank" rel="noopener noreferrer">Project Page</a>
     </div>
   </div>
 </div>
