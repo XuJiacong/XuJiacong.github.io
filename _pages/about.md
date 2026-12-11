@@ -71,6 +71,24 @@ Selected Publications
 ======
 
 <div class="pub-entry">
+  <div class="pub-thumbnail pub-thumbnail--with-sound">
+    <video id="avant-demo" autoplay muted loop playsinline controls preload="metadata" aria-label="AVANT audio-video editing demo">
+      <source src="videos/avant_demo_clip.mp4" type="video/mp4">
+    </video>
+    <button class="pub-sound-toggle" type="button" data-video-sound-toggle aria-controls="avant-demo" aria-label="AVANT demo sound" aria-pressed="false" hidden>Enable sound</button>
+  </div>
+  <div class="pub-info">
+    <b>AVANT: Agentic Audio-Video Editing with Attention Control</b><br>
+    Wen Zhang, <b>Jiacong Xu</b>, Dingqiang Ye, Vishal M. Patel<br>
+    <i>arXiv 2026</i>
+    <div class="buttons">
+      <a href="https://arxiv.org/pdf/2612.08199" target="_blank" rel="noopener noreferrer">PDF</a>
+      <a href="https://kkwenz.github.io/AVANT/" target="_blank" rel="noopener noreferrer">Project Page</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-entry">
   <div class="pub-thumbnail">
     <video autoplay muted loop playsinline preload="metadata" aria-label="Wonder video world model demo">
       <source src="videos/wonder-v2v-cartoon-game.mp4" type="video/mp4">

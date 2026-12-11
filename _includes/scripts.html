@@ -1,3 +1,6 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
+{% if page.url == "/" %}
+<script src="{{ site.baseurl }}/assets/js/publication-video.js" defer></script>
+{% endif %}
 
 {% include analytics.html %}

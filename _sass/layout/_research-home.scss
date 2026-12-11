@@ -583,6 +583,51 @@ body.home-page .pub-entry:hover .pub-thumbnail video {
   transform: scale(1.025);
 }
 
+body.home-page .pub-thumbnail--with-sound {
+  aspect-ratio: auto;
+  flex-direction: column;
+}
+
+body.home-page .pub-thumbnail--with-sound video {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+body.home-page .pub-entry:hover .pub-thumbnail--with-sound video {
+  transform: none;
+}
+
+body.home-page .pub-sound-toggle {
+  width: 100%;
+  min-height: 36px;
+  margin: 0;
+  padding: 6px 10px;
+  border: 0;
+  border-top: 1px solid var(--portfolio-line);
+  border-radius: 0;
+  background: var(--portfolio-surface-muted);
+  color: var(--portfolio-ink);
+  font: inherit;
+  font-size: 0.7rem;
+  font-weight: 650;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+body.home-page .pub-sound-toggle[hidden] {
+  display: none;
+}
+
+body.home-page .pub-sound-toggle:hover {
+  color: var(--portfolio-accent-strong);
+}
+
+body.home-page .pub-sound-toggle:focus-visible {
+  outline: 3px solid var(--portfolio-accent);
+  outline-offset: -3px;
+}
+
 body.home-page .pub-info {
   min-width: 0;
   max-width: 660px;
