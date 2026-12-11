@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a third-year PhD student in Department of Computer Science of Johns Hopkins University and supervised by Prof. [Vishal M. Patel](https://engineering.jhu.edu/faculty/vishal-patel/) in [VIU](https://engineering.jhu.edu/vpatel36/team/vishalpatel/) Lab. I completed my M.Sc degree in Texas A&M University and worked closely with Prof. Shankar P. Bhattacharyya on Control Theory. Before coming to U.S., I obtained my bachelor degree from University of Science & Technology of China (USTC).
+I am a third-year PhD student in the Department of Computer Science at Johns Hopkins University, advised by Prof. [Vishal M. Patel](https://engineering.jhu.edu/faculty/vishal-patel/) in the [VIU](https://engineering.jhu.edu/vpatel36/team/vishalpatel/) Lab. I received my M.Sc. degree from Texas A&M University, where I worked closely with Prof. Shankar P. Bhattacharyya on control theory. Before coming to the U.S., I received my bachelor's degree from the University of Science and Technology of China (USTC).
 
 **I am looking for full-time opportunities starting in 2027!**
 
@@ -49,22 +49,22 @@ Experience
     <div class="experience-info">
       <b>Research Intern</b>
       <span>Honda Research Institute USA, Inc.</span>
-      <p>Post-training of Multimodal LLM</p>
+      <p>Post-training of Multimodal LLMs</p>
     </div>
   </div>
 </div>
 
 News
 ======
-- **\[2026.6\]** One paper was accepted by ECCV 2026!
-- **\[2026.3\]** One paper was accepted by CVPR 2026!
-- **\[2026.1\]** One paper was accepted by ICLR 2026!
-- **\[2025.5\]** One paper was accepted by CVPRW 2025!
-- **\[2025.3\]** Two paper were accepted by CVPR 2025 and selected as **Highlight**!
-- **\[2024.8\]** Two paper were accepted by NeurIPS 2024!
-- **\[2024.6\]** One paper was accepted by ECCV 2024!
-- **\[2023.6\]** One paper was accepted by ICCV 2023!
-- **\[2023.3\]** One paper was accepted by CVPR 2023!
+- **\[2026.6\]** One paper was accepted to ECCV 2026!
+- **\[2026.3\]** One paper was accepted to CVPR 2026!
+- **\[2026.1\]** One paper was accepted to ICLR 2026!
+- **\[2025.5\]** One paper was accepted to CVPRW 2025!
+- **\[2025.3\]** Two papers were accepted to CVPR 2025 and selected as **Highlights**!
+- **\[2024.8\]** Two papers were accepted to NeurIPS 2024!
+- **\[2024.6\]** One paper was accepted to ECCV 2024!
+- **\[2023.6\]** One paper was accepted to ICCV 2023!
+- **\[2023.3\]** One paper was accepted to CVPR 2023!
 
 
 Selected Publications
@@ -264,7 +264,7 @@ Selected Publications
   </div>
   <div class="pub-info">
     <b>PIDNet: A Real-time Semantic Segmentation Network Inspired by PID Controllers</b><br>
-    <b>Jiacong Xu</b>, Zixiang Xiong, Shankar P Bhattacharyya<br>
+    <b>Jiacong Xu</b>, Zixiang Xiong, Shankar P. Bhattacharyya<br>
     <i>CVPR 2023</i>
     <div class="buttons">
       <a href="https://arxiv.org/pdf/2206.02066" target="_blank">PDF</a>
