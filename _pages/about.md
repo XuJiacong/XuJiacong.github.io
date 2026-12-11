@@ -108,7 +108,7 @@ Selected Publications
 <div class="pub-entry">
   <div class="pub-thumbnail">
     <video id="instanthdr-demo" autoplay muted loop playsinline preload="metadata" aria-label="Chair scene comparison: GaussHDR (left) and InstantHDR (Ours) (right)">
-      <source src="videos/instanthdr-chair-comparison.mp4" type="video/mp4">
+      <source src="videos/instanthdr-chair-comparison.mp4?v=black-labels" type="video/mp4">
     </video>
   </div>
   <div class="pub-info">
