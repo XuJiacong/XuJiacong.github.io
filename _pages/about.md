@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a third-year PhD student in the Department of Computer Science at Johns Hopkins University, advised by Prof. [Vishal M. Patel](https://engineering.jhu.edu/faculty/vishal-patel/) in the [VIU](https://engineering.jhu.edu/vpatel36/team/vishalpatel/) Lab. I received my M.Sc. degree from Texas A&M University, where I worked closely with Prof. Shankar P. Bhattacharyya on control theory. Before coming to the U.S., I received my bachelor's degree from the University of Science and Technology of China (USTC).
+I am a fourth-year PhD student in the Department of Computer Science at Johns Hopkins University, advised by Prof. [Vishal M. Patel](https://engineering.jhu.edu/faculty/vishal-patel/) in the [VIU](https://engineering.jhu.edu/vpatel36/team/vishalpatel/) Lab. I received my M.Sc. degree from Texas A&M University, where I worked closely with Prof. Shankar P. Bhattacharyya on control theory. Before coming to the U.S., I received my bachelor's degree from the University of Science and Technology of China (USTC).
 
 **I am looking for full-time opportunities starting in 2027!**
 
