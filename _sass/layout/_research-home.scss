@@ -584,13 +584,10 @@ body.home-page .pub-entry:hover .pub-thumbnail video {
 }
 
 body.home-page .pub-thumbnail--with-sound {
-  aspect-ratio: auto;
-  flex-direction: column;
+  position: relative;
 }
 
 body.home-page .pub-thumbnail--with-sound video {
-  height: auto;
-  aspect-ratio: 16 / 9;
   object-fit: contain;
 }
 
@@ -599,17 +596,18 @@ body.home-page .pub-entry:hover .pub-thumbnail--with-sound video {
 }
 
 body.home-page .pub-sound-toggle {
-  width: 100%;
-  min-height: 36px;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  min-height: 28px;
   margin: 0;
-  padding: 6px 10px;
+  padding: 4px 8px;
   border: 0;
-  border-top: 1px solid var(--portfolio-line);
-  border-radius: 0;
-  background: var(--portfolio-surface-muted);
-  color: var(--portfolio-ink);
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.65);
+  color: #ffffff;
   font: inherit;
-  font-size: 0.7rem;
+  font-size: 0.65rem;
   font-weight: 650;
   line-height: 1.2;
   cursor: pointer;
@@ -620,7 +618,7 @@ body.home-page .pub-sound-toggle[hidden] {
 }
 
 body.home-page .pub-sound-toggle:hover {
-  color: var(--portfolio-accent-strong);
+  background: rgba(0, 0, 0, 0.85);
 }
 
 body.home-page .pub-sound-toggle:focus-visible {

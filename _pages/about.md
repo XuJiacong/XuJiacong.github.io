@@ -80,7 +80,7 @@ Selected Publications
   <div class="pub-info">
     <b>AVANT: Agentic Audio-Video Editing with Attention Control</b><br>
     Wen Zhang, <b>Jiacong Xu</b>, Dingqiang Ye, Vishal M. Patel<br>
-    <i>arXiv 2026</i>
+    <i>Under Review</i>
     <div class="buttons">
       <a href="https://arxiv.org/pdf/2612.08199" target="_blank" rel="noopener noreferrer">PDF</a>
       <a href="https://kkwenz.github.io/AVANT/" target="_blank" rel="noopener noreferrer">Project Page</a>
